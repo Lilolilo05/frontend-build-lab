@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13T13:11:40.822Z",
+  "node": "v24.22.0",
+  "platform": "win32 10.0.22631",
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "method": "5 последовательных production-сборок, время процесса npm; зависимости установлены, кэш ОС не очищался",
+  "tools": {
+    "vite": {
+      "runs_ms": [
+        1005,
+        824,
+        820,
+        859,
+        852
+      ],
+      "median_ms": 852,
+      "files": [
+        {
+          "file": "dist/vite/assets/index-Da_46Uth.css",
+          "bytes": 1433,
+          "gzip": 717
+        },
+        {
+          "file": "dist/vite/assets/index-okMOJnqN.js",
+          "bytes": 5273,
+          "gzip": 2546
+        },
+        {
+          "file": "dist/vite/assets/report-DzbVJngv.js",
+          "bytes": 170,
+          "gzip": 176
+        },
+        {
+          "file": "dist/vite/index.html",
+          "bytes": 389,
+          "gzip": 307
+        }
+      ],
+      "total_bytes": 7265,
+      "total_gzip": 3746
+    },
+    "webpack": {
+      "runs_ms": [
+        6585,
+        3369,
+        2820,
+        2908,
+        2846
+      ],
+      "median_ms": 2908,
+      "files": [
+        {
+          "file": "dist/webpack/assets/531.d2903482.js",
+          "bytes": 343,
+          "gzip": 266
+        },
+        {
+          "file": "dist/webpack/assets/main.34686e99.css",
+          "bytes": 1438,
+          "gzip": 723
+        },
+        {
+          "file": "dist/webpack/assets/main.593f66e3.js",
+          "bytes": 4758,
+          "gzip": 2410
+        },
+        {
+          "file": "dist/webpack/index.html",
+          "bytes": 334,
+          "gzip": 271
+        }
+      ],
+      "total_bytes": 6873,
+      "total_gzip": 3670
+    }
+  }
+}
